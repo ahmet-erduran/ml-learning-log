@@ -23,6 +23,8 @@ Kendi çalışma notlarım: makine öğrenmesini ve derin öğrenmeyi temelden �
 | `cv.py` | Cross-validation and grid search without leakage |
 | `scikit.py` | Imputation and preprocessing basics |
 | `ml_tekrar.py` | One-file review of the whole classical ML workflow |
+| `titanic.py` | Titanic survival, first pass: 60/20/20 split, ColumnTransformer preprocessing, logistic regression with C tuning, decision tree and k-NN comparison, log loss |
+| `titanic_final.py` | Titanic, second pass: leakage-free feature engineering (title, family size, family group) and a cross-validated check of whether the new features help |
 
 ## Deep learning (`DL ALGORİTMALARI/`)
 
