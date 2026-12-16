@@ -32,7 +32,7 @@ Kendi çalışma notlarım: makine öğrenmesini ve derin öğrenmeyi temelden �
 |---|---|
 | [Python review](DL/python_tekrar/pythontekrari.ipynb) | Functions, recursion, nested lists and classes |
 | [Micrograd notebook](DL/micrograd/micrograd.ipynb) | Scalar automatic differentiation and backpropagation |
-| [Micrograd script](DL/python_tekrar/mg_final.py) | A standalone Python implementation of the scalar engine |
+| [Micrograd script](DL/micrograd/mg_final.py) | A standalone Python implementation of the scalar engine |
 | [Makemore, part 1](DL/makemore/part1.ipynb) | Counting and visualizing character bigrams in names |
 
 The deep learning exercises follow Andrej Karpathy's [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html).
