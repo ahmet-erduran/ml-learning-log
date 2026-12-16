@@ -6,7 +6,7 @@ self-contained experiment written while learning the topic.
 
 Kendi çalışma notlarım: makine öğrenmesini ve derin öğrenmeyi temelden çalışırken yazdığım küçük deneyler.
 
-## Classical ML (`ML ALGORİTMALARI ve BAŞLANGIÇ/`)
+## Classical ML ([ML](ML/))
 
 | File | Topic |
 |---|---|
@@ -26,17 +26,31 @@ Kendi çalışma notlarım: makine öğrenmesini ve derin öğrenmeyi temelden �
 | `titanic.py` | Titanic survival, first pass: 60/20/20 split, ColumnTransformer preprocessing, logistic regression with C tuning, decision tree and k-NN comparison, log loss |
 | `titanic_final.py` | Titanic, second pass: leakage-free feature engineering (title, family size, family group) and a cross-validated check of whether the new features help |
 
-## Deep learning (`DL ALGORİTMALARI/`)
+## Deep learning and Python practice
 
 | File | Topic |
 |---|---|
-| `micrograd.ipynb` | Following Andrej Karpathy's *Neural Networks: Zero to Hero* — building a scalar autograd engine and backpropagation from scratch |
+| [Python review](DL/python_tekrar/pythontekrari.ipynb) | Functions, recursion, nested lists and classes |
+| [Micrograd notebook](DL/micrograd/micrograd.ipynb) | Scalar automatic differentiation and backpropagation |
+| [Micrograd script](DL/python_tekrar/mg_final.py) | A standalone Python implementation of the scalar engine |
+| [Makemore, part 1](DL/makemore/part1.ipynb) | Counting and visualizing character bigrams in names |
 
-Next: makemore (bigram → MLP → WaveNet), then GPT from scratch.
+The deep learning exercises follow Andrej Karpathy's [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html).
 
 ## Run
 
+From the repository root, try a classical ML example:
+
 ```bash
-pip install numpy pandas scipy scikit-learn
-python "ML ALGORİTMALARI ve BAŞLANGIÇ/knn.py"
+python -m pip install numpy pandas scipy scikit-learn
+python ML/knn.py
 ```
+
+For the notebooks:
+
+```bash
+python -m pip install jupyterlab matplotlib torch graphviz
+jupyter lab
+```
+
+Run the Makemore notebook from its own directory so it can read [names.txt](DL/makemore/names.txt). To render computation graphs in Micrograd, install the Graphviz system executable as well.
